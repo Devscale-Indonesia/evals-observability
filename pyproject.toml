@@ -1,0 +1,20 @@
+[project]
+name = "evals-observability"
+version = "0.1.0"
+description = "Basic OpenAI completion examples for evals and observability."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chonkie>=1.6.8",
+    "langfuse>=4.12.0",
+    "openai>=2.0.0",
+    "openai-agents>=0.17.7",
+    "openinference-instrumentation-openai-agents>=1.6.1",
+    "pydantic>=2.13.4",
+    "pypdf>=6.14.2",
+    "python-dotenv>=1.0.0",
+    "reportlab>=5.0.0",
+]
+
+[tool.uv]
+package = false
